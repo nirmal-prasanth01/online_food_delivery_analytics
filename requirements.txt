@@ -1,0 +1,12 @@
+# ✅ 2. requirements.txt (All packages)
+
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+sqlalchemy
+pymysql
+cryptography
+python-dateutil
